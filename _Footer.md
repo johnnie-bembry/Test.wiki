@@ -5,13 +5,12 @@ Markdown: Preflight
     *   [What is preflight (pF)?](#preflight)
     *   [Goals](#goals)
     *   [Roadmap](#roadmap)
-*   [Block Elements](#block)
-    *   [Paragraphs and Line Breaks](#p)
-    *   [Headers](#header)
+    *   [Drumbeats](#drumbeat)
+    *   [Demos](#demos)
+*   [Want to Contribute?](#contributors)
+    *   [Create an Issue](#issue)
+    *   [Developers/Engineers](#dev)
     *   [Blockquotes](#blockquote)
-    *   [Lists](#list)
-    *   [Code Blocks](#precode)
-    *   [Horizontal Rules](#hr)
 *   [Span Elements](#span)
     *   [Links](#link)
     *   [Emphasis](#em)
@@ -84,8 +83,12 @@ Go [Here](https://cuddly-doodle-c59a62ee.pages.github.io/docs/getting-started/) 
 * * *
 
 
-<h2 id="block">Block Elements</h2>
+<h2 id="contributors">Want to Contribute?</h2>
 
+This project needs your help to succeed in making Tanzu amazing! We need help with:
+* Documentation
+* Writing initial preflight checks, and
+* Creating a secure runtime for preflight!
 
 <h3 id="p">Paragraphs and Line Breaks</h3>
 
