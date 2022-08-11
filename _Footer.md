@@ -5,10 +5,11 @@ Markdown: Preflight
     *   [What is preflight (pF)?](#preflight)
     *   [Goals](#goals)
     *   [Roadmap](#roadmap)
-    *   [Drumbeats](#drumbeat)
-    *   [Demos](#demos)
+    *   [Past Drumbeats](#drumbeats)
+    *   [Past Demos](#demos)
+    *   [Local Files](#local)
 *   [Want to Contribute?](#contributors)
-    *   [Create an Issue](#issue)
+    *   [Create new issues](#issues)
     *   [Developers/Engineers](#dev)
     *   [Blockquotes](#blockquote)
 *   [Span Elements](#span)
@@ -80,41 +81,35 @@ Go [Here](https://cuddly-doodle-c59a62ee.pages.github.io/docs/getting-started/) 
 - [X] `preflight execute [PRODUCT]` executes the preflights in `preflight list`
       on a remote machine in parallel
 
+<h3 id="drumbeats">Past Drumbeats</h3>
+
+Insert link here
+
+<h3 id="demos">Past Demos</h3>
+
+Insert link here
+
+<h3 id="local">Local files</h3>
+
+Insert link here
+
 * * *
 
 
 <h2 id="contributors">Want to Contribute?</h2>
 
-This project needs your help to succeed in making Tanzu amazing! We need help with:
+This project needs your help to succeed in making Tanzu amazing! 
+
+We need help with:
 * Documentation
 * Writing initial preflight checks, and
 * Creating a secure runtime for preflight!
 
-<h3 id="p">Paragraphs and Line Breaks</h3>
+<h3 id="issues">Create new issues</h3>
 
-A paragraph is simply one or more consecutive lines of text, separated
-by one or more blank lines. (A blank line is any line that looks like a
-blank line -- a line containing nothing but spaces or tabs is considered
-blank.) Normal paragraphs should not be indented with spaces or tabs.
+[Create new issues](https://github.com/vmware-tanzu-labs/tanzu-preflight-system/issues/new)
 
-The implication of the "one or more consecutive lines of text" rule is
-that Markdown supports "hard-wrapped" text paragraphs. This differs
-significantly from most other text-to-HTML formatters (including Movable
-Type's "Convert Line Breaks" option) which translate every line break
-character in a paragraph into a `<br />` tag.
-
-When you *do* want to insert a `<br />` break tag using Markdown, you
-end a line with two or more spaces, then type return.
-
-Yes, this takes a tad more effort to create a `<br />`, but a simplistic
-"every line break is a `<br />`" rule wouldn't work for Markdown.
-Markdown's email-style [blockquoting][bq] and multi-paragraph [list items][l]
-work best -- and look better -- when you format them with hard breaks.
-
-  [bq]: #blockquote
-  [l]:  #list
-
-
+DM a maintainer in the code owners file or request an invite to become a Contributor!
 
 <h3 id="header">Headers</h3>
 
