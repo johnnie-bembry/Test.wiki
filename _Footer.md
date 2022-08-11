@@ -50,61 +50,36 @@ Go [Here](https://cuddly-doodle-c59a62ee.pages.github.io/docs/getting-started/) 
 * To give users new to Tanzu software more information into its dependencies and requirements.
 
 
-<h3 id="autoescape">Automatic Escaping for Special Characters</h3>
+<h3 id="roadmap">Roadmap</h3>
+### v0.3.0-beta
 
-In HTML, there are two characters that demand special treatment: `<`
-and `&`. Left angle brackets are used to start tags; ampersands are
-used to denote HTML entities. If you want to use them as literal
-characters, you must escape them as entities, e.g. `&lt;`, and
-`&amp;`.
+- [ ] Preflight checks for TKGm on AWS
+- [ ] Preflight checks for TKGS
+- [ ] Allow strict host key checking with `--enable-strict-host-key-checking`
 
-Ampersands in particular are bedeviling for web writers. If you want to
-write about 'AT&T', you need to write '`AT&amp;T`'. You even need to
-escape ampersands within URLs. Thus, if you want to link to:
+### v0.2.0-alpha
 
-    http://images.google.com/images?num=30&q=larry+bird
+- [X] Tanzu Preflight System Git Book
+- [X] Run product preflight checks individually
+- [X] Labels
+- [X] Multiple SSH credentials
+- [X] Automated preflight check tests
+- [ ] Support for versions
+- [ ] Bundling preflight checks into `preflight` binary
+- [X] Actually working CI
 
-you need to encode the URL as:
+### v0.1.0-alpha
 
-    http://images.google.com/images?num=30&amp;q=larry+bird
-
-in your anchor tag `href` attribute. Needless to say, this is easy to
-forget, and is probably the single most common source of HTML validation
-errors in otherwise well-marked-up web sites.
-
-Markdown allows you to use these characters naturally, taking care of
-all the necessary escaping for you. If you use an ampersand as part of
-an HTML entity, it remains unchanged; otherwise it will be translated
-into `&amp;`.
-
-So, if you want to include a copyright symbol in your article, you can write:
-
-    &copy;
-
-and Markdown will leave it alone. But if you write:
-
-    AT&T
-
-Markdown will translate it to:
-
-    AT&amp;T
-
-Similarly, because Markdown supports [inline HTML](#html), if you use
-angle brackets as delimiters for HTML tags, Markdown will treat them as
-such. But if you write:
-
-    4 < 5
-
-Markdown will translate it to:
-
-    4 &lt; 5
-
-However, inside Markdown code spans and blocks, angle brackets and
-ampersands are *always* encoded automatically. This makes it easy to use
-Markdown to write about HTML code. (As opposed to raw HTML, which is a
-terrible format for writing about HTML syntax, because every single `<`
-and `&` in your example code needs to be escaped.)
-
+- [X] Configuration file schema for Tanzu Preflight System
+- [X] `preflight version`
+- [X] `preflight list products` shows a list of products with preflights
+- [X] `prefight list checks [PRODUCT]` shows list of preflights in a table
+- [X] Preflights support custom flags
+- [X] The preflight check runner (via reusable SSH connections through the SSH
+  Control Master)
+- [X] `preflight execute [PRODUCT] --test` executes tests of preflights
+- [X] `preflight execute [PRODUCT]` executes the preflights in `preflight list`
+      on a remote machine in parallel
 
 * * *
 
