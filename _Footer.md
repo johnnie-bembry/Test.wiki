@@ -10,8 +10,8 @@ Markdown: Preflight
     *   [Local Files](#local)
 *   [Want to Contribute?](#contributors)
     *   [Create new issues](#issues)
-    *   [Developers/Engineers](#dev)
-    *   [Blockquotes](#blockquote)
+    *   [Developers/Engineers](#devs)
+    *   [Product Managers](#pms)
 *   [Span Elements](#span)
     *   [Links](#link)
     *   [Emphasis](#em)
@@ -111,42 +111,13 @@ We need help with:
 
 DM a maintainer in the code owners file or request an invite to become a Contributor!
 
-<h3 id="header">Headers</h3>
+<h3 id="devs">Developers/Engineers</h3>
 
-Markdown supports two styles of headers, [Setext] [1] and [atx] [2].
+If you're a developer/engineer new to pF, please start here (<-- insert link)
 
-Setext-style headers are "underlined" using equal signs (for first-level
-headers) and dashes (for second-level headers). For example:
+<h3 id="pms">Product Managers</h3>
 
-    This is an H1
-    =============
-
-    This is an H2
-    -------------
-
-Any number of underlining `=`'s or `-`'s will work.
-
-Atx-style headers use 1-6 hash characters at the start of the line,
-corresponding to header levels 1-6. For example:
-
-    # This is an H1
-
-    ## This is an H2
-
-    ###### This is an H6
-
-Optionally, you may "close" atx-style headers. This is purely
-cosmetic -- you can use this if you think it looks better. The
-closing hashes don't even need to match the number of hashes
-used to open the header. (The number of opening hashes
-determines the header level.) :
-
-    # This is an H1 #
-
-    ## This is an H2 ##
-
-    ### This is an H3 ######
-
+If you're a Product Manager new to pF, please start here (<-- insert link)
 
 <h3 id="blockquote">Blockquotes</h3>
 
