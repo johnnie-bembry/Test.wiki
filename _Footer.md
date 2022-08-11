@@ -42,13 +42,14 @@ Go [Here](https://cuddly-doodle-c59a62ee.pages.github.io/docs/getting-started/) 
 
 
 <h3 id="roadmap">Roadmap</h3>
-### v0.3.0-beta
+
+#### v0.3.0-beta
 
 - [ ] Preflight checks for TKGm on AWS
 - [ ] Preflight checks for TKGS
 - [ ] Allow strict host key checking with `--enable-strict-host-key-checking`
 
-### v0.2.0-alpha
+#### v0.2.0-alpha
 
 - [X] Tanzu Preflight System Git Book
 - [X] Run product preflight checks individually
@@ -59,7 +60,7 @@ Go [Here](https://cuddly-doodle-c59a62ee.pages.github.io/docs/getting-started/) 
 - [ ] Bundling preflight checks into `preflight` binary
 - [X] Actually working CI
 
-### v0.1.0-alpha
+#### v0.1.0-alpha
 
 - [X] Configuration file schema for Tanzu Preflight System
 - [X] `preflight version`
