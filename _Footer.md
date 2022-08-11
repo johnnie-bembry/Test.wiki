@@ -33,7 +33,7 @@ can [see the source for it by adding '.text' to the URL][src].
 
 <h3 id="preflight">What is preflight (pF)?</h3>
 
-Tanzu Preflight System, or preflight is the easiest way to confirm an environment is ready to install Tanzu software, such as:
+Tanzu Preflight System, or preflight (pF) is the easiest way to confirm an environment is ready to install Tanzu software, such as:
 
 * Tanzu Kubernetes Grid Service (for vSphere),
 * Multicloud Tanzu Kubernetes Grid,
